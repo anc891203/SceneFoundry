@@ -6,7 +6,11 @@
 
 🪑 Rigid Object: We then utilize **3D FUTURE** as the rigid objects in the generated scene.
 
-Please download 3D FRONT, 3D FUTURE dataset, and GAPartNet dataset.
+💻 Articulated object: We utilize articulated objects in **GAPartNet** dataset for the generated scene.
+
+Download 3D FRONT and 3D FUTURE dataset with the instruction in [this website](https://tianchi.aliyun.com/specials/promotion/alibaba-3d-scene-dataset).
+
+To download GAPartNet dataset, please refer to [this website](https://huggingface.co/datasets/yangyandan/GAPartNet_PhyScene).
 
 ### Preprocess data
 
