@@ -1,9 +1,9 @@
 <h2 align="center">
   <b>SceneFoundry: Generating Interactive Infinite 3D Worlds</b>
   <hr>
-  <p align="center">
-    <img src="image/teaser.png" width="100%" />
-  </p>
+  <div style="text-align: center">
+  <img src="image/teaser.png"  />
+  </div>
 </h2>
 
 ## ⚙️ Installation & Dependencies
