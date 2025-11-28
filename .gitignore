@@ -13,7 +13,7 @@ visual/
 visual_ablation/
 
 *.swp
-*.png
+# *.png
 *.so
 .vscode/
 *.bbl
