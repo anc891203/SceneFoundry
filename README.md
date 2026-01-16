@@ -1,6 +1,33 @@
 <h2 align="center">
   <b>SceneFoundry: Generating Interactive Infinite 3D Worlds</b>
   <hr>
+  <div align="center">
+  <!-- Paper -->
+  <a href="./docs/scenefoundry_arxiv.pdf">
+  <img src="https://www.google.com/search?q=https://img.shields.io/badge/Paper-PDF-red%3Fstyle%3Dflat-square%26logo%3Dadobeacrobatreader" alt="Paper">
+  </a>
+  <!-- arXiv -->
+  <a href="https://arxiv.org/abs/2601.05810">
+  <img src="https://www.google.com/search?q=https://img.shields.io/badge/arXiv-2601.05810-b31b1b.svg%3Fstyle%3Dflat-square" alt="arXiv">
+  </a>
+  <!-- HF Paper -->
+  <a href="#">
+  <img src="https://www.google.com/search?q=https://img.shields.io/badge/%25F0%259F%25A4%2597%2520Hugging%2520Face-Paper-yellow%3Fstyle%3Dflat-square" alt="HF Paper">
+  </a>
+  <!-- Video -->
+  <a href="#">
+  <img src="https://www.google.com/search?q=https://img.shields.io/badge/Video-YouTube-red%3Fstyle%3Dflat-square%26logo%3Dyoutube" alt="Video">
+  </a>
+  <!-- Demo -->
+  <a href="#">
+  <img src="https://www.google.com/search?q=https://img.shields.io/badge/Demo-Webpage-blue%3Fstyle%3Dflat-square%26logo%3Dgooglechrome" alt="Demo">
+  </a>
+  <!-- Code -->
+  <a href="https://github.com/anc891203/SceneFoundry">
+  <img src="https://www.google.com/search?q=https://img.shields.io/badge/GitHub-Code-black%3Fstyle%3Dflat-square%26logo%3Dgithub" alt="Code">
+  </a>
+  </div>
+
   <div style="text-align: center">
   <img src="image/teaser.png"  />
   </div>
